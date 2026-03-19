@@ -35,7 +35,7 @@
       const s = crypto.randomUUID();
       localStorage.setItem("wplaceoki-oauth-test-state", s);
       location.href =
-        `https://auth.wplaceoki.com/authorize?redirect_uri=${encodeURIComponent(location.origin + "/protected.html")}&client_state=${encodeURIComponent(s)}`;
+        `https://auth.wplaceoki.com/guard/login?redirect_uri=https%3A%2F%2Fstates.wplaceoki.com%2F `;
     };
   </script>
 </body>
